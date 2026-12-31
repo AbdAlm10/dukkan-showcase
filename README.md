@@ -1,5 +1,6 @@
 <p align="center">
-  <a href="https://dukkan.space"><img src="docs/images/cover.webp" alt="دكّان: كل منتجاتك برابط واحد" width="100%"></a>
+  <a href="https://dukkan.space"><img src="docs/images/cover.webp" alt="(الموقع حالياً موقف)" width="100%"></a>
+   <a href="https://dukkan.space"><img src="docs/images/cover.webp" alt="دكّان: كل منتجاتك برابط واحد" width="100%"></a>
 </p>
 
 <p align="center">
@@ -37,28 +38,7 @@
 - **أرقام مفهومة:** مين شاف، وشو أكتر شي عجبهم.
 - **تطبيق أندرويد** بتصوّر المنتج وبتضيفه من الجوال.
 
-## الأسعار
-
-| | مجاني | أساسي | Pro |
-|---|:---:|:---:|:---:|
-| **بالشهر** | 0$ | 4$ | 9$ |
-| **بالسنة** | 0$ | 40$ | 90$ |
-| منتجات | 10 | 500 | بلا حدود |
-| صور لكل منتج | 1 | 5 | 10 |
-| تصنيفات | 3 | 10 | بلا حدود |
-| خيارات المنتج (لون، قياس) | ✕ | 3 | بلا حدود |
-| رمز QR | ✕ | ✓ | ✓ |
-| نطاق خاص | ✕ | ✕ | ✓ |
-
 أول 10 أيام تجربة بميزات الخطة الأساسية.
-
-## كيف مبني
-
-- **الموقع والمتاجر واللوحة:** Next.js و TypeScript و Tailwind.
-- **التطبيق:** Expo و React Native.
-- **البيانات:** Supabase، وكل تاجر بياناته معزولة عن غيره.
-
-<p align="center"><img src="docs/images/code.webp" alt="الكود خاص، بس الباقي كله هون" width="100%"></p>
 
 <p align="center">
   <a href="https://dukkan.space"><img src="docs/images/b-web.webp" alt="افتح متجرك" height="52"></a>
