@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://dukkan.space"><img src="docs/images/cover.webp" alt="(الموقع حالياً موقف)" width="100%"></a>
-   <a href="https://dukkan.space"><img src="docs/images/cover.webp" alt="دكّان: كل منتجاتك برابط واحد" width="100%"></a>
+  <h3 align="center">(الموقع حالياً موقف)</h3>
+  <a href="https://dukkan.space"><img src="docs/images/cover.webp" alt="دكّان: كل منتجاتك برابط واحد" width="100%"></a>
 </p>
 
 <p align="center">
